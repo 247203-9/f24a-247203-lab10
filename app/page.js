@@ -6,7 +6,7 @@ export default function Home() {
       <p className="eyebrow">CITY STAND BUS OFFICE</p>
       <h1>Welcome to the City Stand Bus Office</h1>
       <p>Check today’s bus routes, departure times, and seat prices.</p>
-      <Link className="button" href="/routes">View bus routes</Link>
+      <Link className="button" href="/routes">Explore Available Bus Routes →</Link>
     </section>
   );
 }
