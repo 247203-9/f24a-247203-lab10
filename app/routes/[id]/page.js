@@ -13,7 +13,7 @@ export default async function RoutePage({ params }) {
   return (
     <section className="panel">
       <p className="eyebrow">ROUTE DETAILS</p>
-      <h1>Route {route.id}</h1>
+      <p>Please arrive 15 minutes before departure.</p>
       <div className="detail-grid">
         <div className="detail-item"><span>Destination</span><strong>{route.city}</strong></div>
         <div className="detail-item"><span>Departure</span><strong>{route.time}</strong></div>
